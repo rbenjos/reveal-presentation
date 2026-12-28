@@ -24,6 +24,17 @@
   .model:active { cursor: grabbing; }
   .model canvas { display: block; }
   .with-model { display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; align-items: center; }
+  .ankle { display: grid; grid-template-columns: 330px 1fr; gap: 24px; align-items: center; }
+  .ankle .model { height: 540px; mask: linear-gradient(to right, #0000, #000 7% 93%, #0000), linear-gradient(#0000, #000 7% 93%, #0000); mask-composite: intersect; }
+  .ankle p, .ankle li { font-size: 27px; line-height: 1.35; }
+  .ankle ol, .ankle ul { list-style: none; margin: 0; }
+  .ankle li b { display: block; }
+  .steps { display: grid; }
+  .steps > * { grid-area: 1 / 1; margin: 0; }
+  .scale { height: 12px; border-radius: 6px; background: linear-gradient(to left, #f3ead6, #f0a020, #d3261a); border: 1px solid #ccc; }
+  .scale-text { display: flex; justify-content: space-between; font-size: 19px; }
+  .c-synd { color: #b83f25; } .c-lat { color: #22689f; } .c-med { color: #2a7a53; }
+  .src { font-size: 21px; } .src li { margin-bottom: .55em; }
 </style>
 </head>
 <body>
@@ -34,6 +45,67 @@
       <h1>כותרת המצגת</h1>
       <p>שם המציג, תאריך</p>
       <aside class="notes">כאן כותבים הערות למציג. לחיצה על S פותחת את חלון ההערות.</aside>
+    </section>
+
+    <!-- קרסול: העצמות והתנועות ב-ankle-data.js, התצוגה ב-src/ankle.js, החישוב ב-sim/ -->
+    <section>
+      <h2>הרצועות של הקרסול</h2>
+      <div class="ankle">
+        <ul>
+          <li class="fragment c-synd"><b>סינדסמוזה</b>AITFL, PITFL, IOL והממברנה</li>
+          <li class="fragment c-lat"><b>לטרלי</b>ATFL, CFL, PTFL</li>
+          <li class="fragment c-med"><b>דלטואיד</b>שכבה עמוקה ושטחית</li>
+        </ul>
+        <div class="model" data-model="ankle-parts" data-prevent-swipe role="img" aria-label="עצמות ורצועות של קרסול ימין"></div>
+      </div>
+      <aside class="notes">קרסול ימין. כל לחיצה מדגישה קבוצת רצועות ומסובבת אליה. אפשר לגרור בכל רגע.</aside>
+    </section>
+
+    <section>
+      <h2>איזו רצועה נמתחת מתי?</h2>
+      <div class="ankle">
+        <div>
+          <ul>
+            <li class="fragment"><b>פלנטרפלקסיה 30°</b>ATFL והדלטואיד הקדמי</li>
+            <li class="fragment"><b>דורסיפלקסיה 18°</b>PTFL והדלטואיד האחורי</li>
+          </ul>
+          <div class="scale"></div>
+          <div class="scale-text"><span>רפויה</span><span>מתוחה</span></div>
+        </div>
+        <div class="model" data-model="ankle-normal" data-prevent-swipe role="img" aria-label="תנועת קרסול תקינה, הרצועות נצבעות לפי המתיחה"></div>
+      </div>
+      <aside class="notes">כדאי לשאול לפני הלחיצה. הצבע מחושב מהאורך של כל רצועה בכל רגע: אדום מלא הוא התארכות של 10% ומעלה.</aside>
+    </section>
+
+    <section>
+      <h2>שבר פיבולה במנגנון SER</h2>
+      <div class="ankle">
+        <div>
+          <div class="steps">
+            <p class="fragment fade-out" data-fragment-index="0"><b>לפני הפגיעה</b><br>הכף מסתובבת החוצה וה‑AITFL נמתח</p>
+            <p class="fragment fade-in-then-out" data-fragment-index="0"><b>שלב 1</b><br>ה‑AITFL נקרע</p>
+            <p class="fragment fade-in-then-out" data-fragment-index="1"><b>שלב 2</b><br>שבר אלכסוני בפיבולה, מקדימה־למטה לאחורה־למעלה</p>
+            <p class="fragment fade-in-then-out" data-fragment-index="2"><b>שלב 3</b><br>ה‑PITFL נקרע (או שבר בפטיש האחורי)</p>
+            <p class="fragment" data-fragment-index="3"><b>שלב 4</b><br>הדלטואיד נקרע (או שבר בפטיש המדיאלי), והטאלוס זז לטרלית</p>
+          </div>
+          <div class="scale" style="margin-top:30px"></div>
+          <div class="scale-text"><span>רפויה</span><span>מתוחה</span></div>
+        </div>
+        <div class="model" data-model="ankle-ser" data-prevent-swipe role="img" aria-label="שלבי שבר קרסול במנגנון סופינציה וסיבוב חיצוני"></div>
+      </div>
+      <aside class="notes">סדר הקרעים נקבע לפי לאוגה־הנסן ולא חושב. התזוזה בין הקרעים כן חושבה. בשלב 2 המקטע הדיסטלי מסתובב החוצה וזז אחורה יחד עם הטאלוס, שעדיין מוחזק בצד המדיאלי. ה‑PITFL כמעט לא נמתח במודל, ולכן הקרע שלו בשלב 3 מוצג לפי הסיווג ולא כתוצאה של החישוב. ב-MRI ובגופות הסדר לא תמיד מתקיים. הכף נעה כגוש אחד, והסופינציה ההתחלתית לא מוצגת.</aside>
+    </section>
+
+    <section>
+      <h2>על מה המודל מבוסס</h2>
+      <ul class="src">
+        <li>עצמות: BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 JP</li>
+        <li>אחיזות הסינדסמוזה: <a href="https://doi.org/10.1177/0363546514554911">Williams 2015</a>. לטרליות: <a href="https://doi.org/10.2106/JBJS.M.00798">Clanton 2014</a>. דלטואיד, מיקום מקורב: <a href="https://doi.org/10.2106/JBJS.M.00870">Campbell 2014</a></li>
+        <li>תנועת הפיבולה בסיבוב חיצוני: <a href="https://doi.org/10.1080/00016470310014283">Beumer 2003</a> מדדו <span dir="ltr">2–5°</span>, המודל נותן 2.8° בעומס של <span dir="ltr">7.5 Nm</span></li>
+        <li>פתיחת הסינדסמוזה אחרי קרע מלא: <a href="https://doi.org/10.2106/00004623-199506000-00005">Xenos 1995</a> מדדו 7.3 מ"מ, המודל נותן רק 3.5 מ"מ</li>
+        <li>סדר הקרעים לפי Lauge-Hansen. הסדר שנוי במחלוקת: <a href="https://doi.org/10.2106/JBJS.G.01288">Haraguchi 2009</a>, <a href="https://doi.org/10.1053/j.jfas.2017.12.009">Çabuk 2018</a></li>
+        <li>קשיחות הרצועות והכוחות הם הערכה. המודל להוראה בלבד</li>
+      </ul>
     </section>
 
     <!-- שקפי תלת־ממד: המודלים עצמם מוגדרים ב-src/models.js -->
@@ -101,6 +173,7 @@
 <script>
   Reveal.initialize({ rtl: true, hash: true, slideNumber: 'c/t', plugins: [RevealNotes] });
 </script>
+<script src="ankle-data.js"></script>
 <script src="models.js"></script>
 </body>
 </html>

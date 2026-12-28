@@ -1,0 +1,44 @@
+AITFL len 20.5 A [-92.4  77.4  76.9] B [-102.2   65.4   63.7]
+PITFL len 17.6 A [-88.   76.7  39.7] B [-101.3   65.4   40.5]
+IOL len 5.8 A [-93.8  87.9  58. ] B [-97.5  84.7  55.9]
+ATFL len 18.8 A [-106.4   47.4   58.6] B [-91.1  53.5  67.5]
+CFL len 27.4 A [-103.6   42.5   50.8] B [-93.3  24.   33.7]
+PTFL len 22.5 A [-101.2   48.7   44.1] B [-80.3  47.5  36.1]
+dPTT len 14.4 A [-60.4  65.8  53.9] B [-58.8  54.7  46.8]
+dATT len 11.2 A [-58.1  60.5  69.1] B [-61.8  53.9  75.1]
+TNL len 28.8 A [-54.1  66.3  72. ] B [-59.7  48.8  92.2]
+TCL len 23.8 A [-53.8  61.9  65.1] B [-60.5  41.4  57.1]
+IOM len 15.4 A [-91.1 215.4  65.3] B [-103.4  215.2   56.5]
+T 0 foot ER  -0.2 flex  -0.0 talus lat 0.1 up 0.1 ant 0.0 | fib ER   0.3 lat 0.2 post -0.2 up 0.0 | gap -0.0 2.3 | {'AITFL': -0.6, 'PITFL': 0.2, 'IOL': -6.8, 'ATFL': 0.2, 'CFL': -0.5, 'PTFL': -0.3, 'dPTT': -8.5, 'dATT': -14.1, 'TNL': -5.6, 'TCL': -3.6, 'IOM': 0.9}
+T 7.5 foot ER   5.1 flex   0.0 talus lat 0.4 up 0.1 ant 0.4 | fib ER   2.8 lat 0.1 post 0.9 up 0.0 | gap 0.2 2.3 | {'AITFL': 4.7, 'PITFL': -2.5, 'IOL': 1.6, 'ATFL': -2.0, 'CFL': 1.2, 'PTFL': 3.0, 'dPTT': -13.1, 'dATT': 6.2, 'TNL': 3.4, 'TCL': -4.6, 'IOM': 6.1}
+T 20 foot ER   9.9 flex   0.1 talus lat 0.4 up 0.0 ant 0.4 | fib ER   4.8 lat -0.1 post 2.0 up -0.1 | gap -0.2 2.4 | {'AITFL': 9.6, 'PITFL': -4.9, 'IOL': 10.7, 'ATFL': -4.2, 'CFL': 3.9, 'PTFL': 7.4, 'dPTT': -14.4, 'dATT': 21.3, 'TNL': 10.5, 'TCL': -5.1, 'IOM': 10.1}
+F -10 foot ER  -5.2 flex -10.0 talus lat 0.5 up -0.1 ant 1.8 | fib ER   0.5 lat 0.8 post -2.3 up 0.3 | gap 0.3 2.4 | {'AITFL': -5.8, 'PITFL': 3.6, 'IOL': -4.2, 'ATFL': 2.8, 'CFL': 1.6, 'PTFL': -2.7, 'dPTT': -19.5, 'dATT': 0.9, 'TNL': 4.1, 'TCL': -0.7, 'IOM': 1.5}
+F -20 foot ER -12.5 flex -19.9 talus lat 1.0 up -0.6 ant 2.9 | fib ER  -3.6 lat 0.7 post -2.4 up 0.5 | gap 1.0 2.8 | {'AITFL': -8.6, 'PITFL': 6.4, 'IOL': -14.0, 'ATFL': 5.0, 'CFL': 0.9, 'PTFL': -9.3, 'dPTT': -32.8, 'dATT': 6.4, 'TNL': 8.7, 'TCL': -0.6, 'IOM': -2.0}
+F -30 foot ER -18.2 flex -29.9 talus lat 1.4 up -1.3 ant 3.4 | fib ER  -4.2 lat 0.6 post -2.1 up 0.4 | gap 1.7 2.6 | {'AITFL': -8.1, 'PITFL': 6.3, 'IOL': -14.6, 'ATFL': 8.1, 'CFL': 2.6, 'PTFL': -11.9, 'dPTT': -45.4, 'dATT': 16.3, 'TNL': 15.4, 'TCL': -0.5, 'IOM': -3.2}
+F 10 foot ER   2.6 flex   9.9 talus lat 0.2 up -0.3 ant 0.1 | fib ER   1.5 lat 0.2 post 0.3 up 0.1 | gap 0.2 2.6 | {'AITFL': 1.8, 'PITFL': -1.1, 'IOL': -3.2, 'ATFL': 2.6, 'CFL': 0.0, 'PTFL': 2.9, 'dPTT': 11.2, 'dATT': -13.3, 'TNL': -7.5, 'TCL': -1.6, 'IOM': 3.8}
+F 18 foot ER   3.8 flex  17.8 talus lat 0.4 up -0.7 ant 0.9 | fib ER   2.0 lat 0.2 post 0.3 up 0.0 | gap 0.6 2.6 | {'AITFL': 2.3, 'PITFL': -1.3, 'IOL': -2.2, 'ATFL': 6.3, 'CFL': 1.8, 'PTFL': 5.1, 'dPTT': 25.6, 'dATT': -9.4, 'TNL': -8.1, 'TCL': -0.5, 'IOM': 4.1}
+cut () ant diastasis 0.8 foot ER   4.0 flex   0.0 talus lat 0.4 up 0.1 ant 0.4 | fib ER   2.4 lat 0.2 post 0.7 up 0.0 | gap 0.1 2.3 | {
+cut ('AITFL',) ant diastasis 1.1 foot ER   4.4 flex   0.0 talus lat 0.5 up 0.1 ant 0.3 | fib ER   2.9 lat 0.2 post 1.0 up -0.0 | gap 0.2 2.3 | 
+cut ('AITFL', 'IOL') ant diastasis 1.2 foot ER   4.5 flex   0.0 talus lat 0.5 up 0.1 ant 0.2 | fib ER   3.0 lat 0.2 post 1.1 up -0.1 | gap 0.2 2.3 | 
+cut ('AITFL', 'IOL', 'PITFL', 'IOM') ant diastasis 3.5 foot ER   6.9 flex   0.0 talus lat 1.2 up -0.1 ant -0.9 | fib ER   5.6 lat 0.6 post 3.5 up -0.2 | gap -0.1 2.7
+--- SER
+0 foot ER  -0.0 flex  -0.0 talus lat 0.1 up 0.1 ant 0.0 | fib ER   0.3 lat 0.2 post -0.2 up 0.0 | gap -0.0 2.3 | {'AITFL': -0.4, 'PITFL': 0.2, 'IOL': -6.4, 'ATFL': 0.1, 'CFL': -0.4, 'PTFL': -0.1, 'dPTT': -8.8, 'dATT': -13.4, 'TNL': -5.3, 'TCL': -3.7, 'IOM': 1.1}
+0 foot ER   3.0 flex  -0.0 talus lat 0.4 up 0.1 ant 0.4 | fib ER   1.9 lat 0.2 post 0.4 up 0.1 | gap 0.2 2.3 | {'AITFL': 2.3, 'PITFL': -1.6, 'IOL': -2.7, 'ATFL': -1.2, 'CFL': 0.3, 'PTFL': 1.3, 'dPTT': -11.7, 'dATT': -0.7, 'TNL': 0.3, 'TCL': -4.2, 'IOM': 3.8}
+0 foot ER   6.0 flex   0.0 talus lat 0.4 up 0.1 ant 0.4 | fib ER   3.1 lat 0.1 post 1.1 up 0.0 | gap 0.1 2.3 | {'AITFL': 5.6, 'PITFL': -2.9, 'IOL': 3.3, 'ATFL': -2.4, 'CFL': 1.6, 'PTFL': 3.8, 'dPTT': -13.5, 'dATT': 8.9, 'TNL': 4.7, 'TCL': -4.7, 'IOM': 6.9}
+0 foot ER   8.9 flex   0.1 talus lat 0.4 up 0.0 ant 0.4 | fib ER   4.4 lat -0.0 post 1.7 up -0.1 | gap -0.1 2.3 | {'AITFL': 8.6, 'PITFL': -4.4, 'IOL': 8.6, 'ATFL': -3.7, 'CFL': 3.4, 'PTFL': 6.5, 'dPTT': -14.3, 'dATT': 18.2, 'TNL': 9.0, 'TCL': -5.1, 'IOM': 9.2}
+1 foot ER   8.9 flex   0.1 talus lat 0.5 up 0.0 ant 0.1 | fib ER   5.3 lat -0.0 post 2.2 up -0.1 | gap -0.2 2.4 | {'AITFL': 11.2, 'PITFL': -4.6, 'IOL': 15.1, 'ATFL': -2.8, 'CFL': 2.9, 'PTFL': 5.6, 'dPTT': -14.6, 'dATT': 16.7, 'TNL': 8.3, 'TCL': -5.1, 'IOM': 12.6}
+1 foot ER   9.9 flex   0.1 talus lat 0.5 up -0.0 ant 0.1 | fib ER   5.8 lat -0.1 post 2.5 up -0.2 | gap -0.2 2.4 | {'AITFL': 12.5, 'PITFL': -5.1, 'IOL': 18.0, 'ATFL': -3.2, 'CFL': 3.4, 'PTFL': 6.4, 'dPTT': -14.8, 'dATT': 19.6, 'TNL': 9.6, 'TCL': -5.2, 'IOM': 14.0}
+1 foot ER  10.9 flex   0.1 talus lat 0.5 up -0.0 ant -0.0 | fib ER   6.5 lat -0.1 post 2.7 up -0.2 | gap -0.3 2.4 | {'AITFL': 13.9, 'PITFL': -5.7, 'IOL': 20.8, 'ATFL': -3.5, 'CFL': 4.0, 'PTFL': 7.2, 'dPTT': -14.7, 'dATT': 22.3, 'TNL': 10.9, 'TCL': -5.2, 'IOM': 15.2}
+1 foot ER  11.9 flex   0.1 talus lat 0.5 up -0.0 ant -0.1 | fib ER   7.1 lat -0.2 post 3.0 up -0.2 | gap -0.4 2.4 | {'AITFL': 15.3, 'PITFL': -6.3, 'IOL': 23.6, 'ATFL': -3.8, 'CFL': 4.6, 'PTFL': 8.1, 'dPTT': -14.7, 'dATT': 25.1, 'TNL': 12.1, 'TCL': -5.2, 'IOM': 16.4}
+2 foot ER  12.0 flex   0.0 talus lat 0.5 up -0.5 ant -2.5 | fib ER  10.3 lat 1.2 post 4.3 up -1.3 | gap -0.5 2.6 | {'AITFL': 35.9, 'PITFL': -5.1, 'IOL': 2.2, 'ATFL': 1.7, 'CFL': 0.6, 'PTFL': 3.3, 'dPTT': -12.8, 'dATT': 10.4, 'TNL': 5.0, 'TCL': -5.5, 'IOM': 7.4}
+2 foot ER  13.0 flex   0.0 talus lat 0.4 up -0.5 ant -2.8 | fib ER  11.3 lat 1.2 post 4.7 up -1.4 | gap -0.6 2.6 | {'AITFL': 39.5, 'PITFL': -5.7, 'IOL': 2.8, 'ATFL': 1.9, 'CFL': 0.9, 'PTFL': 3.6, 'dPTT': -12.5, 'dATT': 11.5, 'TNL': 5.5, 'TCL': -5.6, 'IOM': 7.6}
+2 foot ER  14.0 flex   0.0 talus lat 0.3 up -0.6 ant -3.1 | fib ER  12.0 lat 1.1 post 5.3 up -1.5 | gap -0.6 2.7 | {'AITFL': 43.0, 'PITFL': -6.2, 'IOL': 3.4, 'ATFL': 2.3, 'CFL': 1.1, 'PTFL': 3.9, 'dPTT': -12.2, 'dATT': 12.5, 'TNL': 5.9, 'TCL': -5.7, 'IOM': 7.7}
+2 foot ER  16.0 flex   0.0 talus lat 0.1 up -0.8 ant -3.8 | fib ER  14.0 lat 1.0 post 6.3 up -1.8 | gap -0.7 2.7 | {'AITFL': 50.2, 'PITFL': -7.4, 'IOL': 4.8, 'ATFL': 3.0, 'CFL': 1.7, 'PTFL': 4.5, 'dPTT': -11.3, 'dATT': 14.6, 'TNL': 6.9, 'TCL': -5.9, 'IOM': 7.9}
+3 foot ER  16.0 flex   0.0 talus lat 0.1 up -0.8 ant -3.8 | fib ER  14.0 lat 1.0 post 6.3 up -1.8 | gap -0.7 2.7 | {'AITFL': 50.2, 'PITFL': -7.4, 'IOL': 4.8, 'ATFL': 3.0, 'CFL': 1.7, 'PTFL': 4.5, 'dPTT': -11.3, 'dATT': 14.6, 'TNL': 6.9, 'TCL': -5.9, 'IOM': 7.9}
+3 foot ER  18.0 flex   0.1 talus lat -0.1 up -0.9 ant -4.6 | fib ER  15.7 lat 0.6 post 7.7 up -2.1 | gap -0.8 2.6 | {'AITFL': 57.9, 'PITFL': -8.2, 'IOL': 6.5, 'ATFL': 3.9, 'CFL': 2.2, 'PTFL': 4.9, 'dPTT': -9.6, 'dATT': 16.2, 'TNL': 7.7, 'TCL': -5.8, 'IOM': 7.5}
+3 foot ER  19.9 flex   0.1 talus lat -0.5 up -1.1 ant -5.4 | fib ER  17.1 lat 0.1 post 9.1 up -2.3 | gap -0.8 2.6 | {'AITFL': 65.4, 'PITFL': -8.7, 'IOL': 8.5, 'ATFL': 4.5, 'CFL': 2.8, 'PTFL': 5.3, 'dPTT': -7.1, 'dATT': 17.3, 'TNL': 8.3, 'TCL': -5.5, 'IOM': 7.6}
+4 foot ER  20.0 flex  -0.0 talus lat 5.5 up -0.6 ant 0.6 | fib ER  19.0 lat 2.0 post 5.4 up 0.6 | gap 0.1 2.1 | {'AITFL': 42.3, 'PITFL': -8.0, 'IOL': 0.0, 'ATFL': 1.6, 'CFL': -1.0, 'PTFL': 2.9, 'dPTT': -3.0, 'dATT': 96.8, 'TNL': 40.6, 'TCL': 14.2, 'IOM': 4.0}
+4 foot ER  22.0 flex  -0.0 talus lat 7.5 up -0.4 ant 1.5 | fib ER  20.9 lat 2.3 post 5.8 up 1.5 | gap -0.1 2.1 | {'AITFL': 44.6, 'PITFL': -7.1, 'IOL': 0.0, 'ATFL': 1.4, 'CFL': -0.9, 'PTFL': 2.7, 'dPTT': 4.7, 'dATT': 125.0, 'TNL': 51.8, 'TCL': 22.5, 'IOM': 3.9}
+4 foot ER  24.0 flex  -0.0 talus lat 7.8 up -0.4 ant 1.9 | fib ER  22.6 lat 2.3 post 6.0 up 1.4 | gap -0.3 2.1 | {'AITFL': 47.1, 'PITFL': -8.3, 'IOL': 0.0, 'ATFL': 1.5, 'CFL': -1.1, 'PTFL': 3.0, 'dPTT': 7.7, 'dATT': 136.4, 'TNL': 56.9, 'TCL': 24.2, 'IOM': 4.1}
+4 foot ER  26.0 flex  -0.0 talus lat 8.2 up -0.4 ant 2.4 | fib ER  24.2 lat 2.4 post 6.2 up 1.3 | gap -0.6 2.1 | {'AITFL': 49.7, 'PITFL': -9.3, 'IOL': 0.0, 'ATFL': 1.5, 'CFL': -1.3, 'PTFL': 3.2, 'dPTT': 11.5, 'dATT': 148.4, 'TNL': 62.2, 'TCL': 26.2, 'IOM': 4.3}
+4 foot ER  28.0 flex  -0.0 talus lat 9.2 up -0.4 ant 2.3 | fib ER  26.1 lat 2.4 post 7.0 up 1.6 | gap -0.6 2.1 | {'AITFL': 54.5, 'PITFL': -9.5, 'IOL': 1.2, 'ATFL': 1.5, 'CFL': -1.2, 'PTFL': 3.5, 'dPTT': 15.8, 'dATT': 162.6, 'TNL': 68.0, 'TCL': 30.5, 'IOM': 4.5}
