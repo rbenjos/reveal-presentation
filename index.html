@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>המצגת שלי</title>
+<link rel="stylesheet" href="reveal/reset.css">
+<link rel="stylesheet" href="reveal/reveal.css">
+<link rel="stylesheet" href="reveal/theme/white.css">
+<style>
+  :root {
+    --r-main-font: "Segoe UI", Arial, sans-serif;
+    --r-heading-font: "Segoe UI", Arial, sans-serif;
+    --r-main-font-size: 36px;
+    --r-heading-text-transform: none;
+    --r-heading-letter-spacing: normal;
+  }
+  .reveal .slides section { text-align: right; }
+  .reveal ul, .reveal ol { display: block; margin: 0 1em 0 0; }
+  .reveal li { margin-bottom: .4em; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  .reveal .slide-number { right: auto; left: 8px; direction: ltr; }
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <section>
+      <h1>כותרת המצגת</h1>
+      <p>שם המציג, תאריך</p>
+      <aside class="notes">כאן כותבים הערות למציג. לחיצה על S פותחת את חלון ההערות.</aside>
+    </section>
+
+    <section>
+      <h2>נקודות שמופיעות אחת אחת</h2>
+      <ul>
+        <li class="fragment">נקודה ראשונה</li>
+        <li class="fragment">נקודה שנייה</li>
+        <li class="fragment">נקודה שלישית</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>שתי עמודות</h2>
+      <div class="cols">
+        <div><h3>צד ימין</h3><p>טקסט או תמונה</p></div>
+        <div><h3>צד שמאל</h3><p>טקסט או תמונה</p></div>
+      </div>
+    </section>
+
+    <!-- שני שקפים אנכיים: מתקדמים ביניהם עם חץ למטה -->
+    <section>
+      <section>
+        <h2>נושא עם הרחבה</h2>
+        <p>חץ למטה פותח את ההרחבה</p>
+      </section>
+      <section>
+        <h2>ההרחבה</h2>
+        <p>פרטים למי ששואל</p>
+      </section>
+    </section>
+
+    <section>
+      <h2>שאלות?</h2>
+    </section>
+
+  </div>
+</div>
+<script src="reveal/reveal.js"></script>
+<script src="reveal/notes.js"></script>
+<script>
+  Reveal.initialize({ rtl: true, hash: true, slideNumber: 'c/t', plugins: [RevealNotes] });
+</script>
+</body>
+</html>
