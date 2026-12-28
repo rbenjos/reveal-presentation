@@ -20,6 +20,10 @@
   .reveal li { margin-bottom: .4em; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
   .reveal .slide-number { right: auto; left: 8px; direction: ltr; }
+  .model { height: 480px; cursor: grab; touch-action: none; }
+  .model:active { cursor: grabbing; }
+  .model canvas { display: block; }
+  .with-model { display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; align-items: center; }
 </style>
 </head>
 <body>
@@ -30,6 +34,31 @@
       <h1>כותרת המצגת</h1>
       <p>שם המציג, תאריך</p>
       <aside class="notes">כאן כותבים הערות למציג. לחיצה על S פותחת את חלון ההערות.</aside>
+    </section>
+
+    <!-- שקפי תלת־ממד: המודלים עצמם מוגדרים ב-src/models.js -->
+    <section>
+      <h2>צורות בסיסיות</h2>
+      <div class="model" data-model="shapes" data-prevent-swipe role="img" aria-label="קובייה, כדור וטבעת בתלת־ממד"></div>
+      <aside class="notes">גוררים עם העכבר כדי לסובב, וגלגלת כדי להתקרב.</aside>
+    </section>
+
+    <section>
+      <h2>עצם ארוכה, סכמטית</h2>
+      <div class="model" data-model="bone" data-prevent-swipe role="img" aria-label="עצם ארוכה סכמטית בתלת־ממד"></div>
+    </section>
+
+    <section>
+      <h2>מפרק ציר, סכמטי</h2>
+      <div class="with-model">
+        <ul>
+          <li>יישור</li>
+          <li class="fragment">כיפוף 45°</li>
+          <li class="fragment">כיפוף 90°</li>
+        </ul>
+        <div class="model" data-model="joint" data-prevent-swipe role="img" aria-label="מפרק ציר סכמטי שמתכופף"></div>
+      </div>
+      <aside class="notes">כל לחיצה מכופפת את המפרק. חזרה אחורה מיישרת אותו.</aside>
     </section>
 
     <section>
@@ -72,5 +101,6 @@
 <script>
   Reveal.initialize({ rtl: true, hash: true, slideNumber: 'c/t', plugins: [RevealNotes] });
 </script>
+<script src="models.js"></script>
 </body>
 </html>

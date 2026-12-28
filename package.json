@@ -1,0 +1,11 @@
+{
+  "name": "reveal-presentation",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/models.js --bundle --minify --format=iife --legal-comments=eof --outfile=models.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "0.188.0"
+  }
+}
