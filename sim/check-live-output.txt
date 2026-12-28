@@ -1,0 +1,20 @@
+0 Nm                       turn 0.0 tilt 0.1 flex -0.0 | talus -0.2,0.1,0.1 | fib ER 0.3 | IOM 1%, PITFL 0%, ATFL 0%, AITFL -0% | 7 steps, 2.55 ms/step
+ER 7.5 Nm                  turn 5.1 tilt -0.1 flex 0.0 | talus -0.5,0.1,0.5 | fib ER 2.9 | IOM 6%, dATT 6%, AITFL 5%, TNL 3% | 7 steps, 1.02 ms/step
+ER 20 Nm                   turn 10.1 tilt 0.1 flex 0.1 | talus -0.4,0.1,0.6 | fib ER 5.2 | dATT 22%, IOL 11%, TNL 11%, IOM 10% | 9 steps, 0.94 ms/step
+ER 5, syndesmosis cut      turn 6.7 tilt 0.7 flex 0.0 | talus -1.0,0.1,-0.5 | fib ER 5.1 | dATT 7%, TNL 3%, PTFL 2%, ATFL 1% | 10 steps, 0.78 ms/step
+PF 30                      turn -18.1 tilt 11.1 flex -29.9 | talus -1.3,-1.3,3.3 | fib ER -4.6 | dATT 16%, TNL 15%, ATFL 8%, PITFL 6% | 34 steps, 0.67 ms/step
+DF 18                      turn 3.2 tilt 0.1 flex 17.8 | talus -0.4,-0.7,0.7 | fib ER 1.9 | dPTT 24%, ATFL 7%, IOM 5%, PTFL 5% | 9 steps, 0.62 ms/step
+inversion 5 Nm             turn -1.1 tilt 2.7 flex -0.0 | talus -0.3,-0.0,0.5 | fib ER -0.8 | IOM 3%, ATFL 3%, PITFL 1%, CFL 1% | 8 steps, 0.62 ms/step
+inv 5, ATFL cut            turn -8.3 tilt 9.1 flex -0.1 | talus -0.6,-0.9,2.9 | fib ER 0.6 | IOM 6%, AITFL 2%, CFL 1%, PITFL 1% | 22 steps, 0.60 ms/step
+inv 5, ATFL+CFL cut        turn -14.8 tilt 35.0 flex -0.1 | talus 0.5,-4.2,3.9 | fib ER 1.2 | IOM 4%, AITFL 1%, PTFL 0%, PITFL 0% | 27 steps, 0.63 ms/step
+eversion 5 Nm              turn -0.1 tilt -2.6 flex -0.0 | talus -0.3,-0.1,0.3 | fib ER 1.3 | IOM 3%, ATFL 2%, PITFL 1%, TCL 1% | 10 steps, 0.72 ms/step
+ev 5, deltoid cut          turn -0.7 tilt -3.8 flex -0.0 | talus -0.2,-0.3,0.3 | fib ER 1.5 | IOM 3%, ATFL 2%, PITFL 2%, PTFL 1% | 11 steps, 0.73 ms/step
+ER 5, fibula+AITFL         turn 9.6 tilt 2.0 flex 0.0 | talus -0.3,-0.2,-1.4 | fib ER 9.4 | IOM 7%, dATT 6%, TNL 4%, PTFL 2% | 14 steps, 1.50 ms/step
+ER 5, SER4                 turn 30.3 tilt -2.0 flex 0.0 | talus -4.0,-0.5,3.4 | fib ER 28.8 | IOM 10%, PTFL 6%, IOL 3%, ATFL 2% | 28 steps, 1.01 ms/step
+ER 10, everything cut      turn 40.1 tilt -4.5 flex 0.0 | talus -2.4,-0.8,4.5 | fib ER 18.8 |  | 31 steps, 0.94 ms/step
+drawer                     turn 0.3 tilt 0.2 flex -1.0 | talus -0.4,0.1,0.7 | fib ER 0.8 | IOM 2%, PITFL 1%, ATFL -0%, CFL -0% | 8 steps, 0.74 ms/step
+drawer, ATFL cut           turn 0.2 tilt 0.2 flex -1.0 | talus -0.4,0.1,0.7 | fib ER 0.8 | IOM 2%, PITFL 1%, CFL -0%, PTFL -0% | 8 steps, 0.74 ms/step
+pull fibula lateral        turn -1.4 tilt -0.5 flex -0.0 | talus -1.2,0.1,0.1 | fib ER 0.5 | IOM 13%, IOL 7%, PITFL 5%, ATFL 1% | 15 steps, 0.78 ms/step
+same, syndesmosis cut      turn -4.2 tilt 0.4 flex -0.0 | talus -4.9,-0.0,0.5 | fib ER -6.7 | TCL 6%, dATT 4%, ATFL 4%, dPTT 3% | 12 steps, 0.74 ms/step
+same, fibula broken too    turn -3.7 tilt -0.0 flex -0.0 | talus -4.2,0.0,0.4 | fib ER -7.0 | TCL 5%, PTFL 4%, ATFL 3%, dPTT 1% | 14 steps, 0.89 ms/step
+pull fibula, all cut       turn -11.6 tilt -0.1 flex -0.0 | talus -4.6,-0.2,0.6 | fib ER -25.9 |  | 32 steps, 0.89 ms/step

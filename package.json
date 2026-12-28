@@ -1,6 +1,7 @@
 {
   "name": "reveal-presentation",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "esbuild src/models.js --bundle --minify --format=iife --legal-comments=eof --outfile=models.js"
   },

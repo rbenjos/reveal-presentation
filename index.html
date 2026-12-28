@@ -25,10 +25,31 @@
   .model canvas { display: block; }
   .with-model { display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; align-items: center; }
   .ankle { display: grid; grid-template-columns: 330px 1fr; gap: 24px; align-items: center; }
-  .ankle .model { height: 540px; mask: linear-gradient(to right, #0000, #000 7% 93%, #0000), linear-gradient(#0000, #000 7% 93%, #0000); mask-composite: intersect; }
+  .ankle .model { height: 460px; mask: linear-gradient(to right, #0000, #000 7% 93%, #0000), linear-gradient(#0000, #000 7% 93%, #0000); mask-composite: intersect; }
   .ankle p, .ankle li { font-size: 27px; line-height: 1.35; }
   .ankle ol, .ankle ul { list-style: none; margin: 0; }
   .ankle li b { display: block; }
+  .model-bar { margin-top: 6px; font-size: 20px; }
+  .model-bar label { display: grid; grid-template-columns: 230px 1fr; align-items: center; font-weight: 600; }
+  .model-bar input { width: 100%; height: 40px; margin: 0; accent-color: #b83f25; cursor: pointer; }
+  .model-bar div { display: flex; gap: 8px; }
+  .model-bar button { font: inherit; color: inherit; min-height: 42px; padding: 0 14px; border: 1px solid #bbb; border-radius: 8px; background: #fff; cursor: pointer; }
+  .model-bar button:hover { background: #f1efea; }
+  .model-bar button[aria-pressed=true] { background: #222; color: #fff; }
+  .model-bar :focus-visible { outline: 3px solid #2f7fc1; outline-offset: 2px; }
+  .lab h2 { margin-bottom: 8px; }
+  .lab .ankle .model { height: 415px; }
+  .lab .model-bar label { grid-template-columns: 250px 1fr; }
+  .lab .model-bar input { height: 34px; }
+  .lab-list { font-size: 20px; display: grid; gap: 12px; }
+  .lab-list div { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .lab-list button { font: inherit; font-weight: 600; color: inherit; min-height: 42px; padding: 0 9px; display: flex; align-items: center; gap: 7px; border: 1px solid #bbb; border-radius: 8px; background: #fff; cursor: pointer; white-space: nowrap; }
+  .lab-list button:hover { background: #f1efea; }
+  .lab-list button[aria-pressed=true] { background: #f6e3df; border-color: #7d2a22; }
+  .lab-list div:not(:last-child) button[aria-pressed=true] span { text-decoration: line-through; }
+  .lab-list i { width: 15px; height: 15px; border-radius: 50%; border: 1px solid #999; flex: none; }
+  .lab-list em { margin-inline-start: auto; font-style: normal; font-weight: 400; font-size: 17px; color: #333; }
+  .lab-list :focus-visible { outline: 3px solid #2f7fc1; outline-offset: 2px; }
   .steps { display: grid; }
   .steps > * { grid-area: 1 / 1; margin: 0; }
   .scale { height: 12px; border-radius: 6px; background: linear-gradient(to left, #f3ead6, #f0a020, #d3261a); border: 1px solid #ccc; }
@@ -56,7 +77,7 @@
           <li class="fragment c-lat"><b>לטרלי</b>ATFL, CFL, PTFL</li>
           <li class="fragment c-med"><b>דלטואיד</b>שכבה עמוקה ושטחית</li>
         </ul>
-        <div class="model" data-model="ankle-parts" data-prevent-swipe role="img" aria-label="עצמות ורצועות של קרסול ימין"></div>
+        <div><div class="model" data-model="ankle-parts" data-prevent-swipe role="img" aria-label="עצמות ורצועות של קרסול ימין"></div></div>
       </div>
       <aside class="notes">קרסול ימין. כל לחיצה מדגישה קבוצת רצועות ומסובבת אליה. אפשר לגרור בכל רגע.</aside>
     </section>
@@ -72,7 +93,7 @@
           <div class="scale"></div>
           <div class="scale-text"><span>רפויה</span><span>מתוחה</span></div>
         </div>
-        <div class="model" data-model="ankle-normal" data-prevent-swipe role="img" aria-label="תנועת קרסול תקינה, הרצועות נצבעות לפי המתיחה"></div>
+        <div><div class="model" data-model="ankle-normal" data-prevent-swipe role="img" aria-label="תנועת קרסול תקינה, הרצועות נצבעות לפי המתיחה"></div></div>
       </div>
       <aside class="notes">כדאי לשאול לפני הלחיצה. הצבע מחושב מהאורך של כל רצועה בכל רגע: אדום מלא הוא התארכות של 10% ומעלה.</aside>
     </section>
@@ -91,9 +112,20 @@
           <div class="scale" style="margin-top:30px"></div>
           <div class="scale-text"><span>רפויה</span><span>מתוחה</span></div>
         </div>
-        <div class="model" data-model="ankle-ser" data-prevent-swipe role="img" aria-label="שלבי שבר קרסול במנגנון סופינציה וסיבוב חיצוני"></div>
+        <div><div class="model" data-model="ankle-ser" data-prevent-swipe role="img" aria-label="שלבי שבר קרסול במנגנון סופינציה וסיבוב חיצוני"></div></div>
       </div>
       <aside class="notes">סדר הקרעים נקבע לפי לאוגה־הנסן ולא חושב. התזוזה בין הקרעים כן חושבה. בשלב 2 המקטע הדיסטלי מסתובב החוצה וזז אחורה יחד עם הטאלוס, שעדיין מוחזק בצד המדיאלי. ה‑PITFL כמעט לא נמתח במודל, ולכן הקרע שלו בשלב 3 מוצג לפי הסיווג ולא כתוצאה של החישוב. ב-MRI ובגופות הסדר לא תמיד מתקיים. הכף נעה כגוש אחד, והסופינציה ההתחלתית לא מוצגת.</aside>
+    </section>
+
+    <section class="lab">
+      <h2>מעבדה: תמתחו ותקרעו</h2>
+      <div class="ankle">
+        <div class="lab-list"></div>
+        <div>
+          <div class="model" data-model="ankle-lab" data-prevent-swipe role="img" aria-label="קרסול שאפשר למשוך ולקרוע בו רצועות"></div>
+        </div>
+      </div>
+      <aside class="notes">גוררים את הכף או את הפיבולה: מושכים אותה, עד 200 ניוטון. לוחצים על רצועה, במודל או ברשימה: קורעים או מחזירים. גוררים את הטיביה או את הרקע: מסובבים את המבט. בסיבוב ובהטיה המחוון קובע כוח ולא זווית, ולכן אחרי קרע אותו כוח מזיז יותר. ניסוי טוב: הטיה לאינברסיה, ואז לקרוע ATFL ואחריו CFL. הכף זזה כגוש אחד בלי מפרק סאבטלרי, ולכן הזוויות הן להשוואה בין מצבים ולא ערכים קליניים.</aside>
     </section>
 
     <section>
